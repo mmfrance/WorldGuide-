@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WorldGuide — Study Abroad City Guide</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Top Navigation -->
+  <div class="topbar">
+    <div class="row">
+      <div class="brand">
+        <div class="logo">WG</div>
+        <h1>WorldGuide</h1>
+      </div>
+      <nav>
+        <a href="#" data-link="home" class="active">Home</a>
+        <a href="#" data-link="about">About</a>
+        <a href="#" data-link="faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="shell">
+    <!-- HOME -->
+    <section id="homeView">
+      <div class="hero">
+        <h2>Where to?</h2>
+        <p>Type a city or “city, country” to see weather and student-curated picks.</p>
+        <div class="searchWrap">
+          <div class="search" role="search">
+            <input id="cityInput" type="search" placeholder="e.g., Singapore • Lisbon • Athens • Florence" aria-label="City"/>
+            <button id="goBtn">Search</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Weather + About cards -->
+      <div class="homeGrid">
+        <article class="card">
+          <h3>Weather (mock)</h3>
+          <div class="rows">
+            <div class="row"><span>City</span><span id="wCity">—</span></div>
+            <div class="row big"><span id="wTemp">—°</span></div>
+            <div class="row"><span>Conditions</span><span id="wCond">—</span></div>
+            <div class="row"><span>Feels Like</span><span id="wFeels">—°</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <h3>About this prototype</h3>
+          <p class="muted">Low-fidelity demo: intentionally simple UI and mocked content so you can test the flow. Replace with real APIs later.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CITY -->
+    <section id="cityView" hidden>
+      <div class="card cityHeader">
+        <h3 id="cityTitle">City Guide</h3>
+        <p class="muted" id="citySubtitle">Explore restaurants, bars, clubs, monuments, attractions, events, and reviews.</p>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="City sections">
+        <button class="tab" aria-selected="true"  aria-controls="panel-restaurants" id="tab-restaurants">Restaurants</button>
+        <button class="tab" aria-selected="false" aria-controls="panel-bars"        id="tab-bars">Bars</button>
+        <button class="tab" aria-selected="false" aria-controls="panel-clubs"       id="tab-clubs">Clubs</button>
+        <button class="tab" aria-selected="false" aria-controls="panel-monuments"   id="tab-monuments">Monuments</button>
+        <button class="tab" aria-selected="false" aria-controls="panel-attractions" id="tab-attractions">Attractions</button>
+        <button class="tab" aria-selected="false" aria-controls="panel-events"      id="tab-events">Nearby Events</button>
+        <button class="tab" aria-selected="false" aria-controls="panel-reviews"     id="tab-reviews">Student Reviews</button>
+      </nav>
+
+      <section class="panel" id="panel-restaurants"></section>
+      <section class="panel" id="panel-bars" hidden></section>
+      <section class="panel" id="panel-clubs" hidden></section>
+      <section class="panel" id="panel-monuments" hidden></section>
+      <section class="panel" id="panel-attractions" hidden></section>
+      <section class="panel" id="panel-events" hidden></section>
+      <section class="panel" id="panel-reviews" hidden></section>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="aboutView" hidden>
+      <div class="item">
+        <h3>About WorldGuide</h3>
+        <p>WorldGuide helps study abroad students find trusted city recommendations, nearby events, and peer reviews — all in one place.</p>
+        <p><em>An online platform for college study abroad students to find reliable recommendations in their specific city, with a nearby events tab and student reviews.</em></p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faqView" hidden>
+      <div class="item">
+        <h3>FAQ</h3>
+        <p><strong>Is the data real?</strong> Not yet — this prototype uses mock data only.</p>
+        <p><strong>What’s next?</strong> Hook in real APIs, add auth, and allow students to submit reviews.</p>
+      </div>
+    </section>
+
+    <footer>© 2025 WorldGuide — Prototype</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
